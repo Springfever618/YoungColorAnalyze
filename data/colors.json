@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "title": "近五年(2021-2026)全球流行色数据集 · 小样验证版",
+    "note": "本数据集为流程验证小样(~22条),覆盖国际时装周/手机厂商/汽车厂商三类。hex为官方公布或权威色彩库收录值;标记 approx=true 者为权威近似值(金属/钛/珠光漆无法用单一hex精确表达)。CIELAB由hex实时计算,Pantone除年度代表色为官方色号外,其余为按CIEDE2000计算的最接近色卡。",
+    "generated": "2026-06-07"
+  },
+  "items": [
+    {
+      "id": "f01", "category": "fashion", "brand": "Pantone", "product": "2021年度代表色",
+      "season": "2021", "nameOriginal": "Ultimate Gray", "nameZh": "极致灰",
+      "hex": "#939597", "approx": false,
+      "pantone": { "code": "PANTONE 17-5104 TCX", "official": true },
+      "descriptors": ["practical", "rock solid", "enduring", "dependable", "steady"],
+      "descriptorsZh": ["务实", "坚如磐石", "持久", "可靠", "沉稳"],
+      "source": { "title": "designboom · Pantone Color of the Year 2021", "url": "https://www.designboom.com/design/pantone-color-of-the-year-2021-ultimate-gray-illuminating-12-09-2020/" },
+      "image": null
+    },
+    {
+      "id": "f02", "category": "fashion", "brand": "Pantone", "product": "2021年度代表色",
+      "season": "2021", "nameOriginal": "Illuminating", "nameZh": "亮丽黄",
+      "hex": "#F5DF4D", "approx": false,
+      "pantone": { "code": "PANTONE 13-0647 TCX", "official": true },
+      "descriptors": ["warming", "optimistic", "bright", "hopeful", "sunny"],
+      "descriptorsZh": ["温暖", "乐观", "明亮", "充满希望", "灿烂"],
+      "source": { "title": "designboom · Pantone Color of the Year 2021", "url": "https://www.designboom.com/design/pantone-color-of-the-year-2021-ultimate-gray-illuminating-12-09-2020/" },
+      "image": null
+    },
+    {
+      "id": "f03", "category": "fashion", "brand": "Pantone", "product": "2022年度代表色",
+      "season": "2022", "nameOriginal": "Very Peri", "nameZh": "长春花蓝",
+      "hex": "#6667AB", "approx": false,
+      "pantone": { "code": "PANTONE 17-3938 TCX", "official": true },
+      "descriptors": ["dynamic", "vibrant", "creative", "futuristic", "digital"],
+      "descriptorsZh": ["动感", "鲜活", "富创造力", "未来感", "数字化"],
+      "source": { "title": "TIME · Pantone Color of the Year 2022", "url": "https://time.com/6126463/pantone-color-of-the-year-2022/" },
+      "image": null
+    },
+    {
+      "id": "f04", "category": "fashion", "brand": "Pantone", "product": "2023年度代表色",
+      "season": "2023", "nameOriginal": "Viva Magenta", "nameZh": "非凡洋红",
+      "hex": "#BB2649", "approx": false,
+      "pantone": { "code": "PANTONE 18-1750 TCX", "official": true },
+      "descriptors": ["bold", "fearless", "vibrant", "energetic", "joyful"],
+      "descriptorsZh": ["大胆", "无畏", "鲜艳", "充满活力", "喜悦"],
+      "source": { "title": "Pantone · 18-1750 TCX Viva Magenta", "url": "https://www.pantone.com/color-finder/18-1750-TCX" },
+      "image": null
+    },
+    {
+      "id": "f05", "category": "fashion", "brand": "Pantone", "product": "2024年度代表色",
+      "season": "2024", "nameOriginal": "Peach Fuzz", "nameZh": "柔和桃",
+      "hex": "#FFBE98", "approx": false,
+      "pantone": { "code": "PANTONE 13-1023 TCX", "official": true },
+      "descriptors": ["soft", "velvety", "warm", "nurturing", "cozy"],
+      "descriptorsZh": ["柔软", "丝绒质感", "温暖", "呵护", "惬意"],
+      "source": { "title": "Archi-living · 5 Pantone Colors of the Year", "url": "https://www.archi-living.com/63401/5-pantone-colors-of-the-year-very-peri-viva-magenta-peach-fuzz-mocha-mousse-cloud-dancer/" },
+      "image": null
+    },
+    {
+      "id": "f06", "category": "fashion", "brand": "Pantone", "product": "2025年度代表色",
+      "season": "2025", "nameOriginal": "Mocha Mousse", "nameZh": "摩卡慕斯",
+      "hex": "#A47864", "approx": false,
+      "pantone": { "code": "PANTONE 17-1230 TCX", "official": true },
+      "descriptors": ["sophisticated", "lush", "grounded", "aspirational", "luxe"],
+      "descriptorsZh": ["精致", "醇厚", "踏实", "向往", "奢华"],
+      "source": { "title": "Wix Studio · Mocha Mousse PANTONE 17-1230", "url": "https://www.wix.com/studio/blog/mocha-mousse" },
+      "image": null
+    },
+    {
+      "id": "f07", "category": "fashion", "brand": "Pantone", "product": "2026年度代表色",
+      "season": "2026", "nameOriginal": "Cloud Dancer", "nameZh": "云舞白",
+      "hex": "#F0EEE9", "approx": false,
+      "pantone": { "code": "PANTONE 11-4201", "official": true },
+      "descriptors": ["serene", "fresh start", "versatile", "quiet", "calm"],
+      "descriptorsZh": ["宁静", "全新开始", "百搭", "静谧", "平和"],
+      "source": { "title": "ABC News · Pantone 2026 Color of the Year", "url": "https://abcnews.go.com/GMA/Living/pantone-opts-simplicity-2026-color-year-choice/story?id=128113552" },
+      "image": null
+    },
+    {
+      "id": "f08", "category": "fashion", "brand": "Milan/Paris Runway", "product": "SS26 趋势色",
+      "season": "SS26", "nameOriginal": "Chartreuse", "nameZh": "查特酒绿",
+      "hex": "#C6D11E", "approx": true,
+      "pantone": null,
+      "descriptors": ["breakout", "electric", "bold", "fresh", "of-the-season"],
+      "descriptorsZh": ["黑马色", "电光感", "大胆", "清新", "当季主角"],
+      "source": { "title": "Who What Wear · Milan Fashion Week SS26 Trends", "url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-2026" },
+      "image": null
+    },
+    {
+      "id": "f09", "category": "fashion", "brand": "Chanel/Prada Runway", "product": "SS26 趋势色",
+      "season": "SS26", "nameOriginal": "Burgundy / Merlot", "nameZh": "勃艮第酒红",
+      "hex": "#6D2231", "approx": true,
+      "pantone": null,
+      "descriptors": ["sophisticated", "expensive", "dramatic", "grounding", "wine"],
+      "descriptorsZh": ["精致", "高级", "戏剧化", "压得住场", "酒韵"],
+      "source": { "title": "Grazia · 13 Color Combinations for Spring 2026", "url": "https://graziamagazine.com/us/articles/color-combinations-spring-2026-fashion/" },
+      "image": null
+    },
+    {
+      "id": "f10", "category": "fashion", "brand": "Tory Burch/Chloé Runway", "product": "SS25 趋势色",
+      "season": "SS25", "nameOriginal": "Butter Yellow", "nameZh": "黄油黄",
+      "hex": "#F2E3A6", "approx": true,
+      "pantone": null,
+      "descriptors": ["optimistic", "soft", "pastel", "grown-up", "buttery"],
+      "descriptorsZh": ["乐观", "柔和", "粉彩", "成熟版", "奶油感"],
+      "source": { "title": "Grazia · 13 Color Combinations for Spring 2026", "url": "https://graziamagazine.com/us/articles/color-combinations-spring-2026-fashion/" },
+      "image": null
+    },
+    {
+      "id": "f11", "category": "fashion", "brand": "Prada/Moschino Runway", "product": "SS26 趋势色",
+      "season": "SS26", "nameOriginal": "Tangerine Orange", "nameZh": "橘子橙",
+      "hex": "#F26B1D", "approx": true,
+      "pantone": null,
+      "descriptors": ["splashy", "vibrant", "energetic", "rising", "citrus"],
+      "descriptorsZh": ["亮眼", "鲜活", "活力", "崛起色", "柑橘感"],
+      "source": { "title": "Who What Wear · Milan Fashion Week SS26 Trends", "url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-2026" },
+      "image": null
+    },
+    {
+      "id": "p01", "category": "phone", "brand": "Apple", "product": "iPhone 15 Pro",
+      "season": "2023", "nameOriginal": "Natural Titanium", "nameZh": "原色钛金属",
+      "hex": "#9E9C97", "approx": true,
+      "pantone": null,
+      "descriptors": ["raw metal", "premium", "understated", "durable", "brushed"],
+      "descriptorsZh": ["原生金属", "高端", "低调", "耐用", "拉丝质感"],
+      "source": { "title": "PhoneArena · iPhone 16 colors (Pro titanium lineup)", "url": "https://www.phonearena.com/news/iphone-16-colors_id159657" },
+      "image": null
+    },
+    {
+      "id": "p02", "category": "phone", "brand": "Apple", "product": "iPhone 16 Pro",
+      "season": "2024", "nameOriginal": "Desert Titanium", "nameZh": "沙漠色钛金属",
+      "hex": "#C6A684", "approx": true,
+      "pantone": null,
+      "descriptors": ["warm", "earthy", "copper tint", "subtle", "refined"],
+      "descriptorsZh": ["温暖", "大地色", "微铜调", "含蓄", "精炼"],
+      "source": { "title": "PhoneArena · iPhone 16 Pro Desert Titanium", "url": "https://www.phonearena.com/news/new-iphone-16-pro-desert-titanium-color-bronze-galaxy-note_id161540" },
+      "image": null
+    },
+    {
+      "id": "p03", "category": "phone", "brand": "Apple", "product": "iPhone 17 Pro",
+      "season": "2025", "nameOriginal": "Cosmic Orange", "nameZh": "宇宙橙",
+      "hex": "#E2622A", "approx": true,
+      "pantone": null,
+      "descriptors": ["bold", "high-contrast", "vivid", "statement", "streak-breaking"],
+      "descriptorsZh": ["大胆", "高对比", "鲜亮", "个性宣言", "打破常规"],
+      "source": { "title": "Smartish · iPhone 17 Colors Complete Guide", "url": "https://smartish.com/blogs/news/iphone-17-colors" },
+      "image": null
+    },
+    {
+      "id": "p04", "category": "phone", "brand": "Samsung", "product": "Galaxy S24 Ultra",
+      "season": "2024", "nameOriginal": "Titanium Yellow", "nameZh": "钛黄色",
+      "hex": "#E8DCAE", "approx": true,
+      "pantone": null,
+      "descriptors": ["soft", "pale", "exclusive", "warm", "titanium"],
+      "descriptorsZh": ["柔和", "浅淡", "专属", "暖调", "钛质感"],
+      "source": { "title": "PhoneArena · Galaxy S24 colors", "url": "https://www.phonearena.com/news/galaxy-s24-colors_id151318" },
+      "image": null
+    },
+    {
+      "id": "p05", "category": "phone", "brand": "Samsung", "product": "Galaxy S25 Ultra",
+      "season": "2025", "nameOriginal": "Titanium Silverblue", "nameZh": "钛银蓝",
+      "hex": "#B4BCC2", "approx": true,
+      "pantone": null,
+      "descriptors": ["cool", "silvery", "neutral", "sleek", "titanium"],
+      "descriptorsZh": ["冷调", "银质感", "中性", "利落", "钛质感"],
+      "source": { "title": "PhoneArena · Galaxy S25 colors", "url": "https://www.phonearena.com/news/galaxy-s25-colors_id164118" },
+      "image": null
+    },
+    {
+      "id": "c01", "category": "car", "brand": "Porsche", "product": "911",
+      "season": "经典色", "nameOriginal": "Racing Yellow", "nameZh": "赛道黄",
+      "hex": "#F8CD02", "approx": false,
+      "pantone": null,
+      "descriptors": ["classic", "iconic", "high-gloss", "sporty", "vivid"],
+      "descriptorsZh": ["经典", "标志性", "高亮泽", "运动", "鲜艳"],
+      "source": { "title": "Exotic Car Colors · Porsche Racing Yellow (1S1)", "url": "https://exoticcarcolors.com/car-color/racing-yellow" },
+      "image": null
+    },
+    {
+      "id": "c02", "category": "car", "brand": "Tesla", "product": "Model S/3/X/Y",
+      "season": "2022+", "nameOriginal": "Ultra Red", "nameZh": "烈焰红",
+      "hex": "#E82127", "approx": true,
+      "pantone": null,
+      "descriptors": ["multi-coat", "deep", "premium", "fiery", "saturated"],
+      "descriptorsZh": ["多层喷涂", "深邃", "高级选装", "炽烈", "高饱和"],
+      "source": { "title": "Encycolorpedia · Tesla #e82127", "url": "https://encycolorpedia.com/e82127" },
+      "image": null
+    },
+    {
+      "id": "c03", "category": "car", "brand": "Porsche × Pantone", "product": "2025 车型",
+      "season": "2025", "nameOriginal": "Turbonite", "nameZh": "涡轮灰",
+      "hex": "#8E867A", "approx": true,
+      "pantone": null,
+      "descriptors": ["metallic gray", "satin matte", "gold-bronze tones", "exclusive", "understated"],
+      "descriptorsZh": ["金属灰", "缎面哑光", "金铜微调", "专属", "内敛"],
+      "source": { "title": "Motor1 · Best Car Colors of 2025 (Turbonite)", "url": "https://www.motor1.com/features/461517/best-car-colors/" },
+      "image": null
+    },
+    {
+      "id": "c04", "category": "car", "brand": "Porsche", "product": "2025 车型",
+      "season": "2025", "nameOriginal": "Cartagena Yellow", "nameZh": "卡塔赫纳黄",
+      "hex": "#F2D64B", "approx": true,
+      "pantone": null,
+      "descriptors": ["bright", "pale", "unique", "facade-inspired", "stand-out"],
+      "descriptorsZh": ["明亮", "浅淡", "独特", "灵感源自建筑外墙", "醒目"],
+      "source": { "title": "Motor1 · Best Car Colors of 2025 (Cartagena Yellow)", "url": "https://www.motor1.com/features/461517/best-car-colors/" },
+      "image": null
+    },
+    {
+      "id": "c05", "category": "car", "brand": "BMW", "product": "2025 车型",
+      "season": "2025", "nameOriginal": "Vegas Red Metallic", "nameZh": "维加斯红",
+      "hex": "#B61F2A", "approx": true,
+      "pantone": null,
+      "descriptors": ["shiny", "fire-truck red", "bold", "metallic", "vivid"],
+      "descriptorsZh": ["亮泽", "消防车红", "大胆", "金属漆", "鲜艳"],
+      "source": { "title": "Motor1 · Best Car Colors of 2025 (Vegas Red)", "url": "https://www.motor1.com/features/461517/best-car-colors/" },
+      "image": null
+    },
+    {
+      "id": "c06", "category": "car", "brand": "Chevrolet", "product": "Corvette C8 ZR1",
+      "season": "2025", "nameOriginal": "Hysteria Purple", "nameZh": "狂热紫",
+      "hex": "#5C2E91", "approx": true,
+      "pantone": null,
+      "descriptors": ["intense", "deep purple", "performance", "expressive", "rare"],
+      "descriptorsZh": ["浓烈", "深紫", "性能取向", "张扬", "稀有"],
+      "source": { "title": "Motor1 · Best Car Colors of 2025 (Hysteria Purple)", "url": "https://www.motor1.com/features/461517/best-car-colors/" },
+      "image": null
+    }
+  ]
+}

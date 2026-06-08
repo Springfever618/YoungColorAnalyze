@@ -1,0 +1,30 @@
+[
+  {
+    "category": "phone", "brand": "Apple", "product": "iPhone 16 Pro", "season": "2024",
+    "nameOriginal": "Desert Titanium", "nameZh": "沙漠色钛金属",
+    "hex": "#C6A684", "approx": true,
+    "descriptors": ["warm", "earthy", "copper tint", "subtle", "refined"],
+    "descriptorsZh": ["温暖", "大地色", "微铜调", "含蓄", "精炼"],
+    "source": {"title": "Apple 官网 · iPhone 16 Pro", "url": "https://www.apple.com/iphone-16-pro/"},
+    "image_url": "https://替换为该颜色的官网实拍图URL.png"
+  },
+  {
+    "category": "car", "brand": "Xiaomi", "product": "SU7", "season": "2024",
+    "nameOriginal": "Aqua Blue", "nameZh": "海湾蓝",
+    "hex": "#2F6C84", "approx": true,
+    "descriptors": ["deep", "iconic", "serene", "unique", "soothing"],
+    "descriptorsZh": ["深邃", "标志性", "沉静", "独特", "治愈"],
+    "source": {"title": "小米汽车官网 · SU7 配色", "url": "https://www.xiaomiev.com/"},
+    "image_url": "https://替换为该颜色的官网实拍图URL.jpg"
+  },
+  {
+    "category": "pantone", "brand": "Pantone", "product": "2026年度代表色", "season": "2026",
+    "nameOriginal": "Cloud Dancer", "nameZh": "云舞白",
+    "hex": "#F0EEE9", "approx": false,
+    "pantone_official": "PANTONE 11-4201",
+    "descriptors": ["serene", "fresh start", "versatile", "quiet", "calm"],
+    "descriptorsZh": ["宁静", "全新开始", "百搭", "静谧", "平和"],
+    "source": {"title": "Pantone 官网 · Color of the Year 2026", "url": "https://www.pantone.com/color-of-the-year/2026"},
+    "image_url": null
+  }
+]
